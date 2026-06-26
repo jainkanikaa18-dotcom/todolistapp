@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List application</title>
+    <link rel = "stylesheet" href = "todo.css">
+</head>
+<body>
+     <div class = "container">
+        <h1>To-Do List</h1>
+        <p id = "subtitle">Stay organized. Get things done.</p>
+            <div class = "inputsection">
+                  <input type = "text" id = "inputtext" placeholder = "Enter your task">
+                  <button id = "btn">Add task</button>
+                  <button id ="clear">Clear All</button>
+             </div>
+             <ul id = "tasklist">
+
+             </ul>
+             <div class = "stats">
+             <div class = "stat-box">
+                <h3 >Total Tasks </h3>
+                <span id = "totalTasks">0</span>
+            </div>
+             <div class = "stat-box">
+                <h3 >Completed Tasks  </h3>
+                <span id = "completedTasks">0</span>
+            </div>
+             <div class = "stat-box">
+                <h3 >Pending Tasks </h3>
+                <span id = "pendingTasks">0</span>
+            </div>
+               
+             </div>
+     </div>
+
+    <script src = "todo.js"></script>
+</body>
+</html>
