@@ -2,9 +2,8 @@
 
 A simple and responsive To-Do List application built using HTML, CSS, and JavaScript. This project helps users manage their daily tasks by allowing them to add, edit, delete,  and mark tasks as completed. Tasks are stored in the browser using Local Storage, so they remain available even after refreshing the page.
 
----
 
-## 🚀 Features
+# Features
 
 - Add new tasks
 - Edit existing tasks
